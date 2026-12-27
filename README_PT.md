@@ -5,7 +5,7 @@
 <br><br>
 
 <img src="https://media.tenor.com/43T7J0ptyYUAAAAi/zelda-legend-of-zelda.gif" width="60" />
-<img src="https://komarev.com/ghpvc/?username=d-almeidas&label=VISUALIZAÇÕES%20DO%20PERFIL&color=6e7681&style=for-the-badge" alt="Visualizações do perfil" />
+<img src="https://komarev.com/ghpvc/?username=dd-aires&label=VISUALIZAÇÕES%20DO%20PERFIL&color=6e7681&style=for-the-badge" alt="Visualizações do perfil" />
 
 </div>
 
@@ -112,7 +112,7 @@ Pandas      ░░░░░░░░░░  próximos passos
 
 Um pipeline de dados meteorológicos que coleta informações da API gratuita Open-Meteo, transforma e valida as leituras de temperatura e carrega os resultados no PostgreSQL, evitando observações duplicadas. Inclui tratamento de falhas da API com novas tentativas automáticas.
 
-[Ver código →](https://github.com/d-almeidas/weather-etl)
+[Ver código →](https://github.com/dd-aires/weather-etl)
 
 </td>
 <td width="50%" valign="top">
@@ -122,7 +122,7 @@ Um pipeline de dados meteorológicos que coleta informações da API gratuita Op
 
 Um jogo de RPG por turnos executado no terminal, desenvolvido com programação orientada a objetos. Utiliza as classes `Personagem`, `Guerreiro` e `Mago`, além de herança, uma classe abstrata e um sistema de turnos. A interface utiliza painéis e tabelas da biblioteca `rich`.
 
-[Ver código →](https://github.com/d-almeidas/Python-Poo-studies/blob/main/Poo-Exercices/RPG!!!!!!.py)
+[Ver código →](https://github.com/dd-aires/Python-Poo-studies/blob/main/Poo-Exercices/RPG!!!!!!.py)
 
 </td>
 </tr>
@@ -134,7 +134,7 @@ Um jogo de RPG por turnos executado no terminal, desenvolvido com programação 
 
 Uma tabela de perfil comportamental de clientes desenvolvida em SQLite. Utiliza CTEs, funções de janela e agregações condicionais para calcular o volume de transações, o saldo de pontos, o produto mais utilizado e o dia da semana e período do dia com maior atividade. Considera diferentes janelas de tempo (7, 14, 28 e 56 dias) e inclui um indicador de engajamento recente em comparação ao histórico completo.
 
-[Ver código →](https://github.com/d-almeidas/SQL---Studies/blob/main/exercicos/Projeto/Projeto.sql)
+[Ver código →](https://github.com/dd-aires/SQL---Studies/blob/main/exercicos/Projeto/Projeto.sql)
 
 </td>
 </tr>
@@ -146,7 +146,7 @@ Uma tabela de perfil comportamental de clientes desenvolvida em SQLite. Utiliza 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/d-almeidas/d-almeidas/output/github-snake-dark.svg" alt="Cobra percorrendo minhas contribuições no GitHub" width="100%" />
+<img src="https://raw.githubusercontent.com/dd-aires/dd-aires/output/github-snake-dark.svg" alt="Cobra percorrendo minhas contribuições no GitHub" width="100%" />
 
 </div>
 
@@ -159,7 +159,7 @@ Uma tabela de perfil comportamental de clientes desenvolvida em SQLite. Utiliza 
 <!-- LinkedIn: adicionar aqui quando a conta for criada -->
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/d.aires._)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:neaa01111@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/d-almeidas)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/dd-aires)
 
 <br>
 

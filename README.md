@@ -5,7 +5,7 @@
 <br><br>
 
 <img src="https://media.tenor.com/43T7J0ptyYUAAAAi/zelda-legend-of-zelda.gif" width="60" />
-<img src="https://komarev.com/ghpvc/?username=d-almeidas&label=PROFILE%20VIEWS&color=6e7681&style=for-the-badge" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=dd-aires&label=PROFILE%20VIEWS&color=6e7681&style=for-the-badge" alt="profile views" />
 
 </div>
 
@@ -112,7 +112,7 @@ Pandas      ░░░░░░░░░░  coming soon
 
 A weather data pipeline that fetches data from the free Open-Meteo API, transforms and validates temperature readings, and loads the results into PostgreSQL while avoiding duplicate observations. Includes retry handling for API failures.
 
-[View code →](https://github.com/d-almeidas/weather-etl)
+[View code →](https://github.com/dd-aires/weather-etl)
 
 </td>
 <td width="50%" valign="top">
@@ -122,7 +122,7 @@ A weather data pipeline that fetches data from the free Open-Meteo API, transfor
 
 A turn-based RPG game for the terminal, built with object-oriented programming: `Personagem`, `Guerreiro` and `Mago` classes (character, warrior and mage), inheritance, an abstract class and a turn system. The interface uses panels and tables from the `rich` library.
 
-[View code →](https://github.com/d-almeidas/Python-Poo-studies/blob/main/Poo-Exercices/RPG!!!!!!.py)
+[View code →](https://github.com/dd-aires/Python-Poo-studies/blob/main/Poo-Exercices/RPG!!!!!!.py)
 
 </td>
 </tr>
@@ -134,7 +134,7 @@ A turn-based RPG game for the terminal, built with object-oriented programming: 
 
 A customer behavioral profile table built in SQLite: CTEs, window functions and conditional aggregation to compute transaction volume, points balance, most-used product, and most active weekday/time-of-day across multiple time windows (7/14/28/56 days), plus a recent-vs-lifetime engagement score.
 
-[View code →](https://github.com/d-almeidas/SQL---Studies/blob/main/exercicos/Projeto/Projeto.sql)
+[View code →](https://github.com/dd-aires/SQL---Studies/blob/main/exercicos/Projeto/Projeto.sql)
 
 </td>
 </tr>
@@ -146,7 +146,7 @@ A customer behavioral profile table built in SQLite: CTEs, window functions and 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/d-almeidas/d-almeidas/output/github-snake-dark.svg" alt="Snake eating my GitHub contributions" width="100%" />
+<img src="https://raw.githubusercontent.com/dd-aires/dd-aires/output/github-snake-dark.svg" alt="Snake eating my GitHub contributions" width="100%" />
 
 </div>
 
@@ -159,7 +159,7 @@ A customer behavioral profile table built in SQLite: CTEs, window functions and 
 <!-- LinkedIn: add here when the account is created -->
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/d.aires._)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:neaa01111@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/d-almeidas)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/dd-aires)
 
 <br>
 
